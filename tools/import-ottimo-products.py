@@ -13,7 +13,7 @@ import urllib.request
 import zipfile
 from collections import defaultdict
 from pathlib import Path
-from xml.etree import ElementTree as ET
+from defusedxml import ElementTree as ET
 
 ROOT = Path(__file__).resolve().parents[1]
 TOOLS = ROOT / "tools"
